@@ -6,7 +6,7 @@
 - Bootstrap 5 + Bootstrap Icons
 - JavaScript
 - React.js
-- Vite
+- Vite 
 
 ## التشغيل
 
